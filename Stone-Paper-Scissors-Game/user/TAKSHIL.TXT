@@ -1,0 +1,55 @@
+Takshil
+
+==============================
+Your Choice   : Scissors
+Computer Chose: Scissors
+Result        : Draw
+==============================
+
+==============================
+Your Choice   : Stone
+Computer Chose: Scissors
+Result        : Win
+==============================
+
+==============================
+Your Choice   : Stone
+Computer Chose: Scissors
+Result        : Win
+==============================
+
+==============================
+Your Choice   : Paper
+Computer Chose: Paper
+Result        : Draw
+==============================
+
+==============================
+Your Choice   : Stone
+Computer Chose: Paper
+Result        : Loss
+==============================
+
+==============================
+Your Choice   : Scissors
+Computer Chose: Stone
+Result        : Loss
+==============================
+
+==============================
+Your Choice   : Stone
+Computer Chose: Stone
+Result        : Draw
+==============================
+
+==============================
+Your Choice   : Stone
+Computer Chose: Paper
+Result        : Loss
+==============================
+
+==============================
+Your Choice   : Scissors
+Computer Chose: Paper
+Result        : Win
+==============================
